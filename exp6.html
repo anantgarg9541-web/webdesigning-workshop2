@@ -1,24 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DOM Lab</title>
+    <link rel="stylesheet" href="exp6.css">
 </head>
 <body>
-    <div class="container">
-        
-        <h2>Welcome to JavaScript Lab</h2>
-        <input type="text" id="text input"  placeholder="enter a heading text">
-        <br><br>
-        <button> change heading</button>
-        <button> change background</button>
-        <button>increase font size</button>
-        <br><br>
-        <button>show/hide paragraph</button>
-        <button>reset</button>
 
-        <p>This is a sample paragraph.javascript events can dynamically change content.</p>
+<div class="main">
+    <h1 id="head">Welcome to JavaScript Lab</h1>
+
+    <input type="text" id="text" placeholder="Enter new heading">
+
+    <div>
+        <button onclick="changeText()">Change Heading</button>
+        <button onclick="changeBg()">Change Background</button>
+        <button onclick="increaseSize()">Increase Font</button>
+        <button onclick="togglePara()">Show/Hide</button>
+        <button onclick="resetAll()">Reset</button>
     </div>
+
+    <p id="para">This is a sample paragraph.</p>
+</div>
+
+<script src="exp6.js"></script>
 </body>
 </html>
