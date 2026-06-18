@@ -1,0 +1,22 @@
+body{
+font-family:Arial,sans-serif;
+background:#f0f4f8;
+text-align:center;
+}
+
+.student-card{
+background:white;
+width:260px;
+margin:20px auto;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.student-card h2{
+color:#2563eb;
+}
+
+.student-card p{
+font-size:18px;
+}
